@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#2a150b">
+<title>Popeye Pool</title>
+<meta name="claude:search" content="Popeye Pool is an 8-ball billiards game in a ship's saloon. Aim by touching the table, fine-tune with the wheel, set spin on the cue ball and pull the cue to shoot. Play against a pirate at easy, medium or hard level, or with a friend on one phone.">
+<link rel="icon" href="./assets/icon.png">
+<link rel="preload" href="./assets/Lilita.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./css/game.css?v=0.01">
+</head>
+<body>
+<main id="screen">
+ <div id="board"></div>
+ <div id="loading">
+  <canvas id="cover"></canvas>
+  <canvas id="tint"></canvas>
+ </div>
+ <section id="match" hidden>
+  <div id="hud">
+   <div class="pl" id="pl0"><canvas class="face" width="88" height="88"></canvas><div><b class="nm"></b><canvas class="tray" width="250" height="34"></canvas></div></div>
+   <div class="pl" id="pl1"><canvas class="face" width="88" height="88"></canvas><div><b class="nm"></b><canvas class="tray" width="250" height="34"></canvas></div></div>
+   <div id="modeL"></div>
+  </div>
+ </section>
+ <section id="home" hidden>
+  <div id="actions">
+   <div id="best"></div>
+   <button id="play" class="primary" data-word="playCpu"></button>
+   <div class="row">
+    <button id="duo" data-word="twoPlayers"></button>
+    <button id="language"></button>
+   </div>
+  </div>
+ </section>
+ <div id="tools" hidden>
+  <button id="pause" aria-label="Pause">Ⅱ</button>
+  <button id="sound" aria-label="Sound"></button>
+  <button id="full" aria-label="Fullscreen"><svg viewBox="0 0 50 50"><path d="M6 19V7H18 M32 7H44V19 M44 31V43H32 M18 43H6V31" fill="none" stroke="currentColor" stroke-width="6"/></svg></button>
+ </div>
+ <div id="shade" hidden><article id="panel"></article></div>
+ <small id="version"></small>
+</main>
+<script src="./lib/phaser.min.js"></script>
+<script type="module" src="./js/main.js?v=0.01"></script>
+</body></html>
