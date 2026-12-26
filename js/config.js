@@ -14,7 +14,7 @@ export const AD_CONFIG = {
 };
 
 export const C = {
-  surum: '0.02',
+  surum: '0.03',
   cpuWait: 0.8, // bilgisayar düşünmeye başlamadan önce bekler (sn)
   cpuAim: 1.0, // bilgisayarın ıstakayı çevirme süresi
   guide: 230, // hedef topun gidiş çizgisi (dünya birimi)
