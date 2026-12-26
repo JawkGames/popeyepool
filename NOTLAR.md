@@ -33,7 +33,11 @@ Node denemesi: zor - kolay 12-0; zor maçı ortalama ~20 vuruşta bitiyor; düş
 Ana yayıncı hesabı (pub-7983529419004158).
 | Birim | Kimlik |
 |---|---|
-| Uygulama | (girilecek) |
+| Uygulama | ca-app-pub-7983529419004158~2066135257 |
+| Geçiş | ca-app-pub-7983529419004158/4444886581 |
+| Ödüllü | ca-app-pub-7983529419004158/2357458490 |
+| Ödüllü geçiş | ca-app-pub-7983529419004158/5743682508 |
 
 ## Sürüm geçmişi
+- v0.02: AdMob gerçek kimlikleri (ana hesap).
 - v0.01: ilk sürüm. Fizik, kurallar ve yapay zekâ Node'da bilgisayar-bilgisayar maçlarıyla, sahne akışı sahte Phaser ile denendi; tek kare node-canvas ile çizilip bakıldı. Tarayıcıda oynanarak denenmedi.
